@@ -1,1 +1,1 @@
-* [Cartridge Lists](CartridgeLists)
+* [Cartridge Lists](Cartridge Lists)
