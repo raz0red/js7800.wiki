@@ -60,10 +60,11 @@ Example with Children
         {            
             "name": "Homebrew (Demos)",
             "children": {
+                "pathPrefix": "https://raz0red.github.io/js7800/roms",
                 "files": [        
                     {
                         "name": "Multi-Lock On",
-                        "path": "https://raz0red.github.io/js7800/roms/Multi-Lock On (20140311).a78"            
+                        "path": "Multi-Lock On (20140311).a78"            
                     }
                 ]
             }
