@@ -11,7 +11,7 @@
 
 TODO
 
-##### Fixed Fields
+##### Fields
 
 Field Name | Type | Required | Description
 ---|:---:|---|---
@@ -30,6 +30,8 @@ Example:
 ```
 
 #### <a name="foldersObject"></a>Folders Object
+
+##### Fields
 
 Field Name | Type | Required | Description
 ---|:---:|---|---
