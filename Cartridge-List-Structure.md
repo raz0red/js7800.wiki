@@ -1,11 +1,8 @@
 ## Table of Contents
 
-- [Structure](#structure)
-  - [Document Root](#rootObject)
-  - [Folder](#folderObject)
-  - [File](#fileObject)
-
-### Structure
+- [Document Root](#rootObject)
+- [Folder](#folderObject)
+- [File](#fileObject)
 
 #### <a name="rootObject"></a>Document Root
 
