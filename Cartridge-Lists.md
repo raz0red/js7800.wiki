@@ -7,7 +7,7 @@
 
 ### Structure
 
-#### <a name="root"></a>Document root
+#### <a name="root"></a>Document Root
 
 TODO
 
@@ -15,11 +15,28 @@ TODO
 
 Field Name | Type | Required | Description
 ---|:---:|---|---
-pathPrefix | `string` | No | TODO
+pathPrefix | `string` | No | TODO 
+folders | `array` | No | TODO 
+files | `array` | No | TODO 
+
+Example:
+
+```json
+{
+    "pathPrefix": "https://raz0red.github.io/js7800/roms",
+    "folders": [],
+    "files": []
+}
+```
 
 #### <a name="foldersObject"></a>Folders Object
 
-TODO
+Field Name | Type | Required | Description
+---|:---:|---|---
+name | `string` | No | TODO 
+path | `string` | No | TODO 
+
+Example
 
 ```json
 {
