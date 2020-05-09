@@ -1,7 +1,7 @@
 ## Table of Contents
 
 - [Structure](#structure)
-  - [Root](#rootObject)
+  - [Document Root](#rootObject)
   - [Folder](#folderObject)
   - [File](#fileObject)
 
