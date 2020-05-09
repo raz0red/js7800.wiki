@@ -40,6 +40,12 @@ Example
 
 ```json
 {
+    "folders": [
+        {
+            "name": "Homebrew (Released)",
+            "path": "https://raz0red.github.io/js7800/roms/romlist-homebrew-released.json"
+        }
+    ]
 }
 ```
 
