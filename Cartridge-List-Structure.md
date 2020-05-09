@@ -33,8 +33,8 @@ Example:
 Field Name | Type | Required | Description
 ---|:---:|---|---
 name | `string` | Yes | TODO 
-path | `string` | No | TODO 
-children | `string` | No | TODO 
+path | `url` | No | TODO 
+children |  [Document Root](#rootObject) | No | TODO 
 
 Example
 
@@ -77,7 +77,7 @@ Example with Children
 Field Name | Type | Required | Description
 ---|:---:|---|---
 name | `string` | Yes | TODO 
-path | `string` | Yes | TODO 
+path | `url` | Yes | TODO 
 
 Example
 
