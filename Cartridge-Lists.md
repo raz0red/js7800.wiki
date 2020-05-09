@@ -2,8 +2,8 @@
 
 - [Structure](#structure)
   - [Root](#rootObject)
-  - [Folders](#foldersObject)
-  - [Files](#filesObject)
+  - [Folder](#folderObject)
+  - [File](#fileObject)
 
 ### Structure
 
@@ -29,7 +29,7 @@ Example:
 }
 ```
 
-#### <a name="foldersObject"></a>Folders Object
+#### <a name="folderObject"></a>Folder Object
 
 ##### Fields
 
@@ -73,7 +73,7 @@ Example with Children
 }
 ```
 
-#### <a name="filesObject"></a>Files Object
+#### <a name="fileObject"></a>File Object
 
 ##### Fields
 
