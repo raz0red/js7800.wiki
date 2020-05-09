@@ -52,6 +52,26 @@ Example
 }
 ```
 
+Example with Children
+
+```json
+{
+    "folders": [
+        {            
+            "name": "Homebrew (Demos)",
+            "children": {
+                "files": [        
+                    {
+                        "name": "Multi-Lock On",
+                        "path": "https://raz0red.github.io/js7800/roms/Multi-Lock On (20140311).a78"            
+                    }
+                ]
+            }
+        }
+    ]
+}
+```
+
 #### <a name="filesObject"></a>Files Object
 
 ##### Fields
