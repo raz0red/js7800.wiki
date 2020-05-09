@@ -33,8 +33,8 @@ Example:
 
 Field Name | Type | Required | Description
 ---|:---:|---|---
-name | `string` | No | TODO 
-path | `string` | No | TODO 
+name | `string` | Yes | TODO 
+path | `string` | Yes | TODO 
 
 Example
 
