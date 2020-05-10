@@ -52,6 +52,5 @@ In this particular case, [pastebin](https://pastebin.com/) will be utilized to s
 * Enter the captcha
 * Once the paste is created, click the "raw" button at the top right of the paste
 
-For example, walking through the previous steps resulted in the following paste:
-https://pastebin.com/raw/BU6yecx8
+For example, walking through the previous steps resulted in the following paste: https://pastebin.com/raw/BU6yecx8
 
