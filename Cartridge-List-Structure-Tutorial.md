@@ -36,3 +36,5 @@ For this tutorial, the following simple "cartridge list" will be used. It contai
     ]
 }
 ```
+
+At this point, the document can be saved to an external file with a `.json` extension. For example, the file could be saved to a file named, `my-cartridge-list.json`. 
