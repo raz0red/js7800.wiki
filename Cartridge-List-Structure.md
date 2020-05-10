@@ -1,4 +1,4 @@
-This page contains detailed information about the structure of a "cartridge list" document.
+This page contains detailed information regarding the structure of a "cartridge list" document.
 
 ## Table of Contents
 
