@@ -8,7 +8,7 @@ This page contains a complete end-to-end tutorial that covers the creation and s
 
 #### <a name="createList"></a>Create Cartridge List
 
-For this tutorial, the following simple "cartridge list" will be used. It contains two top-level folders ("Homebrew Games" and "Hombebrew Demos"). Each of these folders contains a single Atari 7800 Cartridge ROM file. 
+For this tutorial, the following simple "cartridge list" will be used. It contains two top-level folders ("Homebrew Games" and "Homebrew Demos"). Each of these folders contains a single Atari 7800 Cartridge ROM file. 
 
 ```json
 {
