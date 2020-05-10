@@ -1,4 +1,4 @@
-This page contains a complete end-to-end tutorial that covers the creation and sharing of a "cartridge list" document.
+This page contains a complete end-to-end tutorial that covers the creation and sharing of a "cartridge list".
 
 ## Table of Contents
 
