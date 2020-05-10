@@ -6,11 +6,13 @@ This page contains a complete end-to-end tutorial that covers the creation and s
 
 #### <a name="createDocument"></a>Create Document
 
+For this tutorial, the following simple "cartridge list" will be used. It contains two top-level folders ("Homebrew Games" and "Hombebrew Demos"). Each of these folders contains a single Atari 7800 Cartridge ROM file. 
+
 ```json
 {
     "folders": [
         {            
-            "name": "Homebrew (Games)",
+            "name": "Homebrew Games",
             "children": {
                 "files": [        
                     {
@@ -21,7 +23,7 @@ This page contains a complete end-to-end tutorial that covers the creation and s
             }
         },
         {            
-            "name": "Homebrew (Demos)",
+            "name": "Homebrew Demos",
             "children": {
                 "files": [        
                     {
