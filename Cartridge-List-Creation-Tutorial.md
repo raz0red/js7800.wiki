@@ -80,4 +80,4 @@ The result of performing the steps above on the previous URL results in the foll
 
 https://git.io/JfW1H
 
-At this point, this much smaller URL can be shared with the "cartridge list" defaulting to the custom list created in step one of this tutorial
+At this point, this much smaller URL can be shared.
