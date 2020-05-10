@@ -82,9 +82,8 @@ Example with Children
 
 Field Name | Type | Required | Description
 ---|:---:|---|---
-name | `string` | Yes | TODO 
-path | `url` | Yes | TODO 
-
+name | `string` | Yes | The name of the cartridge (will be displayed in the JS7800 cartridge drop-down menu)
+path | `url` | No | A URL to an Atari 7800 cartridge ROM. If the URL specified is a relative URL and a `pathPrefix` has been defined in the [Document Root](#rootObject), the `pathPrefix` will be prepended to the URL. If the URL is relative, and a `pathPrefix` has not been defined, the URL of the root document itself will be prepended to the relative URL.
 Example
 
 ```json
