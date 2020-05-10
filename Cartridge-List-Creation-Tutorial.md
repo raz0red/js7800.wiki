@@ -2,8 +2,8 @@ This page contains a complete end-to-end tutorial that covers the creation and s
 
 ## Table of Contents
 
-- [Create Document](#createDocument)
-- [Share Document](#shareDocument)
+- [Create Cartridge List](#createDocument)
+- [Share Cartridge List](#shareDocument)
 
 #### <a name="createDocument"></a>Create Document
 
