@@ -1,4 +1,6 @@
-JS7800 supports the following set of request parameters. Request parameters can be added to the JS7800 URL to control various emulator options. For example, the `cart` request parameter can be used to force loading of a specific cartridge when JS7800 is initially displayed.
+JS7800 supports the following set of request parameters. 
+
+Request parameters can be added to the JS7800 URL to control various emulator options. For example, the `cart` request parameter can be used to force loading of a specific cartridge when JS7800 is initially displayed.
 
 Parameter Name | Description
 :---:|---
