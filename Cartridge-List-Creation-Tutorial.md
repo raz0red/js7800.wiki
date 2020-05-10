@@ -60,7 +60,7 @@ At this point, the URL can be shared with others. The "cartridge list" can now b
 
 #### <a name="defaultList"></a>Default Cartridge List
 
-At this point, a "cartridge list" has been created and shared. However, it is a bit cumbersome to press the "Select Remote File" button and paste in the URL each time you load JS7800. 
+At this point, a "cartridge list" has been created and shared. However, it is a bit cumbersome to press the "Select Remote File" button and paste in the URL (or drag the link) each time you want to use JS7800. 
 
 JS7800 provides the ability to specify the default "cartridge list" as a request parameter. In the following example, the 
 [pastebin](https://pastebin.com/) paste that was created earlier is set as the default "cartridge list" via the `cartlist` request parameter.
