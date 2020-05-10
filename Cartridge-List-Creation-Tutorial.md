@@ -2,10 +2,11 @@ This page contains a complete end-to-end tutorial that covers the creation and s
 
 ## Table of Contents
 
-- [Create List](#createDocument)
-- [Share List](#shareDocument)
+- [Create List](#createList)
+- [Share List](#shareList)
+- [Default List](#defaultList)
 
-#### <a name="createDocument"></a>Create Cartridge List
+#### <a name="createList"></a>Create Cartridge List
 
 For this tutorial, the following simple "cartridge list" will be used. It contains two top-level folders ("Homebrew Games" and "Hombebrew Demos"). Each of these folders contains a single Atari 7800 Cartridge ROM file. 
 
@@ -40,7 +41,7 @@ For this tutorial, the following simple "cartridge list" will be used. It contai
 
 At this point, the document can be saved to an external file with a `.json` extension. For example, the file could be saved to a file named, `my-cartridge-list.json`. Once the file has been created, it can be loaded into JS7800 via the "Select Local File" button, or by dragging and dropping the file onto the JS7800 emulator. 
 
-#### <a name="shareDocument"></a>Share Cartridge List
+#### <a name="shareList"></a>Share Cartridge List
 
 Creating a local "cartridge list" documents works well, but it is not available to others. Using a service such as [gist](https://gist.github.com/) or [pastebin](https://pastebin.com/) allows a "cartridge list" document to be shared easily. 
 
@@ -56,3 +57,13 @@ For example, walking through the previous steps resulted in the following paste:
 https://pastebin.com/raw/BU6yecx8
 
 At this point, the URL can be shared with others. The "cartridge list" can now be loaded into JS7800 via the "Select Remote File" button and providing the paste URL, or by dragging and dropping the paste link above onto the JS7800 emulator.
+
+#### <a name="defaultList"></a>Default Cartridge List
+
+At this point, a "cartridge list" document has been created and shared. However, it is a bit cumbersome to press the "Select Remote File" button and paste in the URL each time. 
+
+JS7800 provides the ability to specify the default "cartridge list" as a request parameter. In the following example, the 
+[pastebin](https://pastebin.com/) paste that was created earlier is set as the default "cartridge list" via the `cartlist` request parameter.
+
+https://raz0red.github.io/js7800/?cartlist=https://pastebin.com/raw/BU6yecx8
+
