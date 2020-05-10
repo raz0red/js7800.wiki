@@ -55,4 +55,4 @@ In this particular case, [pastebin](https://pastebin.com/) will be utilized to s
 For example, walking through the previous steps resulted in the following paste: 
 https://pastebin.com/raw/BU6yecx8
 
-At this point, the URL can be shared with others. The "cartridge list" can be loaded into JS7800 via the "Select Remote File" button and providing the paste URL. 
+At this point, the URL can be shared with others. The "cartridge list" can now be loaded into JS7800 via the "Select Remote File" button and providing the paste URL. 
