@@ -67,3 +67,13 @@ JS7800 provides the ability to specify the default "cartridge list" as a request
 
 https://raz0red.github.io/js7800/?cartlist=https://pastebin.com/raw/BU6yecx8
 
+Using a service like [git.io](https://git.io/) can significantly reduce the length of the URL.
+
+To use [git.io](https://git.io/), perform the following steps:
+* Go to [git.io](https://git.io/)
+* Paste the JS7800 URL with request parameter(s) into the  "URL to shorten..." field
+* Press the "Shorten" button
+
+The result of perform the steps above on the previous URL resulted in the following:
+
+https://git.io/JfW1H
