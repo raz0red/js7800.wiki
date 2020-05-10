@@ -42,4 +42,4 @@ At this point, the document can be saved to an external file with a `.json` exte
 
 #### <a name="shareDocument"></a>Share Document
 
-TODO
+Creating local "cartridge list" documents works well, but they it is not easy to share them with others. Using a service such as [gist](https://gist.github.com/) or [pastebin](https://pastebin.com/) allows a "cartridge list" document to be shared easily. 
