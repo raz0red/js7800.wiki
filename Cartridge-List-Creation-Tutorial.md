@@ -77,3 +77,5 @@ To use [git.io](https://git.io/), perform the following steps:
 The result of perform the steps above on the previous URL resulted in the following:
 
 https://git.io/JfW1H
+
+At this point, this much smaller URL can be shared with the "cartridge list" defaulting to the custom list created in step one of this tutorial
