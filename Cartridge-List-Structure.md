@@ -13,7 +13,7 @@ It contains the lists of folders and/or files.
 
 Field Name | Type | Required | Description
 ---|:---:|---|---
-pathPrefix | `url` | No | The path prefix is the `url` prefix that will prepended to each of the file and/or folder URLs found in the document that are not absolute paths. 
+pathPrefix | `url` | No | The path prefix is the `url` prefix that will prepended to each of the file and/or folder URLs found in the document that are not already fully qualified URLs. 
 folders | `array` | No | An array containing [Folder](#folderObject) objects.
 files | `array` | No | An array containing [File](#fileObject) objects.
 
