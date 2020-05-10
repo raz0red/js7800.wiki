@@ -80,4 +80,4 @@ The result of performing the steps above on the previous URL results in the foll
 
 https://git.io/JfW1H
 
-At this point, this much smaller URL can be shared.
+At this point, this much smaller URL can be shared that includes the cartridge list that was created in step one.
