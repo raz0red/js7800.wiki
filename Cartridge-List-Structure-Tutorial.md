@@ -37,4 +37,4 @@ For this tutorial, the following simple "cartridge list" will be used. It contai
 }
 ```
 
-At this point, the document can be saved to an external file with a `.json` extension. For example, the file could be saved to a file named, `my-cartridge-list.json`. Once the file has been created, it can be loaded into JS7800 via the "Select Local File" button, or by dragging and dropping it onto JS7800. 
+At this point, the document can be saved to an external file with a `.json` extension. For example, the file could be saved to a file named, `my-cartridge-list.json`. Once the file has been created, it can be loaded into JS7800 via the "Select Local File" button, or by dragging and dropping the file onto the JS7800 emulator. 
