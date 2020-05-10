@@ -3,6 +3,7 @@ This page contains a complete end-to-end tutorial that covers the creation and s
 ## Table of Contents
 
 - [Create Document](#createDocument)
+- [Share Document](#shareDocument)
 
 #### <a name="createDocument"></a>Create Document
 
@@ -38,3 +39,7 @@ For this tutorial, the following simple "cartridge list" will be used. It contai
 ```
 
 At this point, the document can be saved to an external file with a `.json` extension. For example, the file could be saved to a file named, `my-cartridge-list.json`. Once the file has been created, it can be loaded into JS7800 via the "Select Local File" button, or by dragging and dropping the file onto the JS7800 emulator. 
+
+#### <a name="shareDocument"></a>Share Document
+
+TODO
