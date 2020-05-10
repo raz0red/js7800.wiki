@@ -1,6 +1,6 @@
-Cartridge lists are...
+"Cartridge list" documents are used to populate the JS7800 cartridge drop-down menu. By default, the cartridge list drop-down menu contains a selection of excellent homebrew titles. However, JS7800 also provides the ability to read external "cartridge list" documents. 
 
-See the following pages for detailed "cartridge list" information.
+The following table contains a list of pages that provide information about the overall "cartridge list" document structure  as well as a complete end-to-end tutorial. 
 
 Page | Description
 :---:|---
