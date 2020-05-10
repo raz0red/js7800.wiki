@@ -30,15 +30,17 @@ Example:
 #### <a name="folderObject"></a>Folder Object
 
 The "Folder" object represents a folder in the cartridge list hierarchy. While the cartridge list structure is
-recursive, allowing infinite levels of nesting, JS7800 only supports a single depth of folders today.
+recursive, allowing infinite levels of nesting, JS7800 only supports a single folder depth today.
 
 ##### Fields
 
 Field Name | Type | Required | Description
 ---|:---:|---|---
-name | `string` | Yes | TODO 
-path | `url` | No | TODO 
-children |  [Document Root](#rootObject) | No | TODO 
+name | `string` | Yes | The name of the folder (will be displayed in the JS7800 cartridge drop-down menu)
+path | `url` | No | A URL to an external "cartridge list" document containing the contents of this folder.
+children |  [Document Root](#rootObject) | No | The contents of this folder defined within this document.  
+
+It is important to note that each folder must have a `path` or `children` field defined, but not both.
 
 Example
 
