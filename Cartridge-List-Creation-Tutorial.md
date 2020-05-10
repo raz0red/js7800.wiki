@@ -67,7 +67,7 @@ JS7800 provides the ability to specify the default "cartridge list" as a request
 
 https://raz0red.github.io/js7800/?cartlist=https://pastebin.com/raw/BU6yecx8
 
-Navigating to the URL above will result in the "cartridge list" created in step one to be displayed by default in the cartridge drop-down menu.
+Navigating to the URL above will result in the "cartridge list" created in step one being displayed by default in the cartridge drop-down menu.
 
 Using a service like [git.io](https://git.io/) can significantly reduce the length of the URL.
 
