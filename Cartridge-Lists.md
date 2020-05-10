@@ -1,6 +1,6 @@
 Cartridge lists are...
 
-See the following...
+See the following pages for detailed "cartridge list" information.
 
 Page | Description
 :---:|---
