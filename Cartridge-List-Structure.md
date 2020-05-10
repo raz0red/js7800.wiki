@@ -37,7 +37,7 @@ recursive, allowing infinite levels of nesting, JS7800 only supports a single fo
 Field Name | Type | Required | Description
 ---|:---:|---|---
 name | `string` | Yes | The name of the folder (will be displayed in the JS7800 cartridge drop-down menu)
-path | `url` | No | A URL to an external "cartridge list" document containing the contents of this folder.
+path | `url` | No | A URL to an external "cartridge list" document containing the contents of this folder. This URL can be a relative URL. If the URL is relative and a `pathPrefix` has been defined in the [Document Root](#rootObject), the `pathPrefix` will be prepended to the URL. If the URL is relative, and a `pathPrefix` has not been defined, the URL of the root document itself will be prepended to the relative URL.
 children |  [Document Root](#rootObject) | No | The contents of this folder defined within this document.  
 
 It is important to note that each folder must have a `path` or `children` field defined, but not both.
