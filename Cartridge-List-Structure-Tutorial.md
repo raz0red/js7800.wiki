@@ -47,4 +47,11 @@ Creating a local "cartridge list" documents works well, but it is not available 
 In this particular case, [pastebin](https://pastebin.com/) will be utilized to share this document. To share the document in [pastebin](https://pastebin.com/), do the following:
 
 * Go to [pastebin](https://pastebin.com/)
-* Copy and pasted the "cartridge list" document defined above into the "New Paste" text box
+* Copy and paste the "cartridge list" document defined above into the "New Paste" text box
+* Click the "Create New Paste" button
+* Enter the captcha
+* Once the paste is created, click the "raw" button at the top right of the paste
+
+For example, walking through the previous steps resulted in the following paste:
+https://pastebin.com/raw/BU6yecx8
+
