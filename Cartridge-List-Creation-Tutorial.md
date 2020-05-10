@@ -45,10 +45,10 @@ At this point, the document can be saved to an external file with a `.json` exte
 
 Creating a local "cartridge list" file works well, but it is not available to others. Using a service such as [gist](https://gist.github.com/) or [pastebin](https://pastebin.com/) allows a "cartridge list" to be shared easily. 
 
-In this particular case, [pastebin](https://pastebin.com/) will be utilized to share this document. To share the document in [pastebin](https://pastebin.com/), do the following:
+In this particular case, [pastebin](https://pastebin.com/) will be utilized to share this list. To share the list in [pastebin](https://pastebin.com/), do the following:
 
 * Go to [pastebin](https://pastebin.com/)
-* Copy and paste the "cartridge list" document defined above into the "New Paste" text box
+* Copy and paste the "cartridge list" defined above into the "New Paste" text box
 * Click the "Create New Paste" button
 * Enter the captcha
 * Once the paste is created, click the "raw" button at the top right of the paste
@@ -60,12 +60,14 @@ At this point, the URL can be shared with others. The "cartridge list" can now b
 
 #### <a name="defaultList"></a>Default Cartridge List
 
-At this point, a "cartridge list" document has been created and shared. However, it is a bit cumbersome to press the "Select Remote File" button and paste in the URL each time. 
+At this point, a "cartridge list" has been created and shared. However, it is a bit cumbersome to press the "Select Remote File" button and paste in the URL each time you load JS7800. 
 
 JS7800 provides the ability to specify the default "cartridge list" as a request parameter. In the following example, the 
 [pastebin](https://pastebin.com/) paste that was created earlier is set as the default "cartridge list" via the `cartlist` request parameter.
 
 https://raz0red.github.io/js7800/?cartlist=https://pastebin.com/raw/BU6yecx8
+
+Navigating to the URL above will result in the "cartridge list" created in stop one above to be displayed by default in the cartridge drop-down menu.
 
 Using a service like [git.io](https://git.io/) can significantly reduce the length of the URL.
 
