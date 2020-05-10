@@ -1,3 +1,5 @@
+This page contains detailed information about the structure of a "cartridge list" document.
+
 ## Table of Contents
 
 - [Document Root](#rootObject)
