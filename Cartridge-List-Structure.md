@@ -29,6 +29,9 @@ Example:
 
 #### <a name="folderObject"></a>Folder Object
 
+The "Folder" object represents a folder in the cartridge list hierarchy. While the cartridge list structure is
+recursive, allowing infinite levels of nesting, JS7800 only supports a single depth of folders today.
+
 ##### Fields
 
 Field Name | Type | Required | Description
