@@ -14,7 +14,7 @@ It contains lists of folders and/or files.
 ##### Fields
 
 Field Name | Type | Required | Description
----|:---:|---|---
+:---:|:---:|---|---
 pathPrefix | `url` | No | The path prefix is the `url` prefix that will prepended to each of the file and/or folder URLs found in the document that are not fully qualified URLs. 
 folders | `array` | No | An array containing [Folder](#folderObject) objects.
 files | `array` | No | An array containing [File](#fileObject) objects.
@@ -37,7 +37,7 @@ recursive, allowing infinite levels of nesting, JS7800 only supports a single fo
 ##### Fields
 
 Field Name | Type | Required | Description
----|:---:|---|---
+:---:|:---:|---|---
 name | `string` | Yes | The name of the folder (will be displayed in the JS7800 cartridge drop-down menu)
 path | `url` | No | A URL to an external "cartridge list" document containing the contents of this folder. If the URL specified is a relative URL and a `pathPrefix` has been defined in the [Document Root](#rootObject), the `pathPrefix` will be prepended to the URL. If the URL is relative, and a `pathPrefix` has not been defined, the URL of the root document itself will be prepended to the relative URL.
 children |  [Document Root](#rootObject) | No | The contents of this folder defined within this document.  
@@ -83,7 +83,7 @@ Example with Children
 ##### Fields
 
 Field Name | Type | Required | Description
----|:---:|---|---
+:---:|:---:|---|---
 name | `string` | Yes | The name of the cartridge (will be displayed in the JS7800 cartridge drop-down menu)
 path | `url` | No | A URL to an Atari 7800 cartridge ROM. If the URL specified is a relative URL and a `pathPrefix` has been defined in the [Document Root](#rootObject), the `pathPrefix` will be prepended to the URL. If the URL is relative, and a `pathPrefix` has not been defined, the URL of the root document itself will be prepended to the relative URL.
 Example
