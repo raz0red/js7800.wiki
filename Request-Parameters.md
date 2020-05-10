@@ -9,6 +9,6 @@ Multiple request parameters can be combined to set more than one option when JS7
 
 https://raz0red.github.io/js7800/?cart=http://raz0red.github.io/js7800/roms/bonq.a78&cartlist=http://raz0red.github.io/js7800/roms/romlist-homebrew-demos.json
 
-Since adding request parameters will typically result in long URLs, the use of the GitHub URL shortening service, git.io, is recommended. The following URL is the shortened version of the example above, containing both cart and cartlist request parameters:
+Since adding request parameters will typically result in long URLs, the use of the GitHub URL shortening service, [git.io](https://git.io), is recommended. The following URL is the shortened version of the example above, containing both cart and cartlist request parameters:
 
 https://git.io/JfcmO
