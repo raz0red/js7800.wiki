@@ -5,4 +5,4 @@ See the navigation bar on the right and table below for a categorized list of JS
 Page | Description
 :---:|---
 [Cartridge Lists](Cartridge%20Lists) | Contains information regarding the overall structure of a "cartridge list" document.
-[Request Parameters](Cartridge%20List%20Creation%20Tutorial) | A complete end-to-end tutorial that covers creating and sharing a "cartridge list".
+[Request Parameters](Request%20Parameters) | A complete end-to-end tutorial that covers creating and sharing a "cartridge list".
