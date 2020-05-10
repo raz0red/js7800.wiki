@@ -7,7 +7,7 @@
 #### <a name="rootObject"></a>Document Root
 
 The "document root" is the top level of a particular cartridge list document. 
-It contains the lists of folders and/or files.
+It contains lists of folders and/or files.
 
 ##### Fields
 
