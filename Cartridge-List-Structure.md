@@ -13,8 +13,8 @@ TODO
 Field Name | Type | Required | Description
 ---|:---:|---|---
 pathPrefix | `string` | No | TODO 
-folders | `array` | No | TODO 
-files | `array` | No | TODO 
+folders | `array` | No | An array containing [Folder](#folderObject) objects.
+files | `array` | No | An array containing [File](#fileObject) objects.
 
 Example:
 
