@@ -14,8 +14,8 @@ This page contains a complete end-to-end tutorial that covers the creation and s
             "children": {
                 "files": [        
                     {
-                        "name": "Multi-Lock On",
-                        "path": "Multi-Lock On (20140311).a78"            
+                        "name": "b*nQ",
+                        "path": "https://raz0red.github.io/js7800/roms/bonq.a78"                    
                     }
                 ]
             }
@@ -26,7 +26,7 @@ This page contains a complete end-to-end tutorial that covers the creation and s
                 "files": [        
                     {
                         "name": "Multi-Lock On",
-                        "path": "Multi-Lock On (20140311).a78"            
+                        "path": "https://raz0red.github.io/js7800/roms/Multi-Lock On (20140311).a78"            
                     }
                 ]
             }
