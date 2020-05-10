@@ -5,5 +5,5 @@ The following table contains a list of pages that provide information about the 
 Page | Description
 :---:|---
 [Structure](Cartridge%20List%20Structure) | Contains information regarding the overall structure of a "cartridge list" document.
-[Tutorial](Cartridge%20List%20Structure%20Tutorial) | A complete end-to-end tutorial that covers creating and sharing a "cartridge list".
+[Tutorial](Cartridge%20List%20Creation%20Tutorial) | A complete end-to-end tutorial that covers creating and sharing a "cartridge list".
 
