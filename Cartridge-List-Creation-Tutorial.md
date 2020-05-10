@@ -5,7 +5,7 @@ This page contains a complete end-to-end tutorial that covers the creation and s
 - [Create List](#createDocument)
 - [Share List](#shareDocument)
 
-#### <a name="createDocument"></a>Create Document
+#### <a name="createDocument"></a>Create Cartridge List
 
 For this tutorial, the following simple "cartridge list" will be used. It contains two top-level folders ("Homebrew Games" and "Hombebrew Demos"). Each of these folders contains a single Atari 7800 Cartridge ROM file. 
 
@@ -40,7 +40,7 @@ For this tutorial, the following simple "cartridge list" will be used. It contai
 
 At this point, the document can be saved to an external file with a `.json` extension. For example, the file could be saved to a file named, `my-cartridge-list.json`. Once the file has been created, it can be loaded into JS7800 via the "Select Local File" button, or by dragging and dropping the file onto the JS7800 emulator. 
 
-#### <a name="shareDocument"></a>Share Document
+#### <a name="shareDocument"></a>Share Cartridge List
 
 Creating a local "cartridge list" documents works well, but it is not available to others. Using a service such as [gist](https://gist.github.com/) or [pastebin](https://pastebin.com/) allows a "cartridge list" document to be shared easily. 
 
