@@ -76,7 +76,7 @@ To use [git.io](https://git.io/), perform the following steps:
 * Paste the JS7800 URL with request parameter(s) into the  "URL to shorten..." field
 * Press the "Shorten" button
 
-The result of performing the steps above on the previous URL results in the following URL:
+The result of performing the steps above on the previous URL results in the following shortened URL:
 
 https://git.io/JfW1H
 
